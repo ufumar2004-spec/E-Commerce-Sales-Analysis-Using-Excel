@@ -33,16 +33,16 @@ This project converts cleaned e-commerce sales data into actionable insights thr
 ## Key Insights
 
 • Product Category Vs Total Amount(Bar chart)
-Which product category has high sales amount Ex.Sports category has high sales
+ - Which product category has high sales amount Ex.Sports category has high sales
 
 • Top 10 Products (Pie Chart)
-Identified most highly sold top 10 products by using filter in pivot table
+ - Identified most highly sold top 10 products by using filter in pivot table
 
 • Age Category Vs Discount(Line Chart)
-Based on Age category the dicounts percentage varies 
+ - Based on Age category the dicounts percentage varies 
 
 • Year wise Total Sales (Bar chart)
-Overall analyzed which year has high sales 2024
+ - Overall analyzed which year has high sales 2024
 
 ## Slicers
 
